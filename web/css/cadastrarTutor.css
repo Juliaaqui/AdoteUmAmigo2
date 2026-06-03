@@ -1,0 +1,103 @@
+/* ==========================================
+   TELA DE CADASTRO COMPLETO DO TUTOR
+   ========================================== */
+
+/* Centraliza o container principal na tela */
+.cadastro-tutor-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    padding: 20px;
+}
+
+/* Caixa branca do formulário */
+.form-box {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 550px; /* Largura confortável para leitura */
+}
+
+.form-box h2 {
+    margin-top: 0;
+    color: #333;
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+}
+
+/* Grupos de inputs */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+.form-group input, 
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    background-color: #fff;
+    transition: border-color 0.2s;
+}
+
+/* Efeito de foco azul/verde elegante ao clicar no input */
+.form-group input:focus, 
+.form-group select:focus {
+    border-color: #008CBA;
+    outline: none;
+}
+
+/* Coloca o CPF e o Estado lado a lado */
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.flex-1 {
+    flex: 1;
+}
+
+/* Botão de Envio */
+.btn-enviar-tutor {
+    background-color: #008CBA;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    padding: 14px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.2s;
+}
+
+.btn-enviar-tutor:hover {
+    background-color: #007ba4;
+}
+
+/* Ajuste para telas pequenas (Celulares) */
+@media (max-width: 480px) {
+    .form-row {
+        flex-direction: column; /* CPF e Estado ficam um embaixo do outro no celular */
+        gap: 0;
+    }
+}

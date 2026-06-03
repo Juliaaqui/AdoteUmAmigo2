@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Animal - Adote um Amigo</title>
+    <link rel="stylesheet" href="css/cadastrarAnimal.css">
+</head>
+<body>
+    <header>
+        <h1>🐾Adote um Amigo - Cadastrar Animal</h1>
+    </header>
+    
+    <div class="container">
+        <h2>Informações do Animal</h2>
+        
+        <form action="CadastrarAnimalServlet" method="POST">
+            <div class="form-group">
+                <label>Espécie:</label>
+                <select name="especie" required>
+                    <option value="">Selecione</option>
+                    <option value="Cachorro">Cachorro</option>
+                    <option value="Gato">Gato</option>
+                    <option value="Outro">Outro</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>Raça:</label>
+                <input type="text" name="raca" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Sexo:</label>
+                <select name="sexo" required>
+                    <option value="Macho">Macho</option>
+                    <option value="Fêmea">Fêmea</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>Idade (anos):</label>
+                <input type="number" name="idade" min="0" max="30" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Peso (kg):</label>
+                <input type="number" step="0.01" name="peso" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Status:</label>
+                <select name="status" required>
+                    <option value="Disponivel">Disponível para adoção</option>
+                    <option value="Adotado">Já foi adotado</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>URL da Foto:</label>
+                <input type="url" name="imagem_url" placeholder="https://exemplo.com/foto.jpg">
+            </div>
+            
+            <div class="form-group">
+                <label>Descrição:</label>
+                <textarea name="descricao" placeholder="Conte um pouco sobre o animal..." required></textarea>
+            </div>
+            
+            <button type="submit" class="btn">Cadastrar Animal</button>
+        </form>
+        
+        <a href="menuTutor.jsp" class="voltar">← Voltar ao Menu</a>
+    </div>
+</body>
+</html>
